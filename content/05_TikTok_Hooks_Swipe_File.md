@@ -1,10 +1,16 @@
+---
+title: TikTok Hooks Swipe File
+---
+
 # TikTok Hooks Swipe File
 
-Source: Section 7 (Growth Loops) of idea_1_v2.md, idea_2_v2.md, and idea_3_v2.md. Deduplicated across all three drafts. Each hook appears in exactly one category.
+71 copy-pasteable hooks across all three product ideas, organized by content archetype. Each hook maps to a proven engagement pattern on short-form video.
 
 ---
 
-## Ego/Validation
+## Ego / Validation
+
+Results-driven hooks that show measurable transformation. Best for mid-funnel audiences who are already aware of the problem.
 
 1. My Rizz Score went from 14 to 76 in one month — here's the training log.
 2. I practiced rizzing for 30 days on AI. Here's what changed in real life.
@@ -26,6 +32,8 @@ Source: Section 7 (Growth Loops) of idea_1_v2.md, idea_2_v2.md, and idea_3_v2.md
 ---
 
 ## Curiosity Gap
+
+Pattern-interrupt hooks that open a loop the viewer needs closed. Best for cold audiences and top-of-funnel reach.
 
 1. POV: The AI said "try again" 12 times before my opener was good enough.
 2. This AI gets visibly uninterested if you're boring — she won't pretend otherwise.
@@ -52,10 +60,12 @@ Source: Section 7 (Growth Loops) of idea_1_v2.md, idea_2_v2.md, and idea_3_v2.md
 
 ## Social Proof
 
+Authority and credibility hooks. Best for converting skeptics who need external validation before trying.
+
 1. I'm a dating coach and this AI simulator is better than my $500 courses.
 2. POV: You spent $100 on a dating coach vs $19 on AI rizz training.
 3. AI profile optimizer vs hiring a real dating consultant: which wins?
-4. Real girls rate profiles 1-10: original vs AI-optimized (wild difference).
+4. Real girls rate profiles 1–10: original vs AI-optimized (wild difference).
 5. Watch AI rebuild my completely boring Hinge bio into something she actually responds to.
 6. My couples therapist recommends this to every client.
 7. Your therapist won't tell you this: the exact ratio of positive to negative interactions that predicts a lasting relationship.
@@ -73,6 +83,8 @@ Source: Section 7 (Growth Loops) of idea_1_v2.md, idea_2_v2.md, and idea_3_v2.md
 ---
 
 ## Fear of Missing Out (FOMO)
+
+Warning and scarcity hooks that create urgency. Best for re-engagement and conversion campaigns.
 
 1. Warning: This AI dating trainer is dangerously addictive.
 2. Guys with 0 matches: your profile is saying something completely different than you think.
