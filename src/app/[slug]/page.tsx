@@ -53,6 +53,18 @@ export default async function DocPage({
 
           {/* Hero */}
           <div className="mb-14">
+            {/* Section badge */}
+            {doc.section === 'swarm' && (
+              <div className="inline-flex items-center gap-1.5 mb-6 px-3 py-1 rounded-full text-[10px] font-semibold tracking-[0.18em] uppercase"
+                style={{
+                  background: 'rgba(251,191,36,0.1)',
+                  border: '1px solid rgba(251,191,36,0.3)',
+                  color: 'rgba(251,191,36,0.85)',
+                }}>
+                ✦ Monetization Swarm v5.2
+              </div>
+            )}
+
             <h1 className="doc-hero-title font-bold leading-[1.06] tracking-[-0.025em] mb-8"
               style={{ fontSize: "clamp(2.2rem, 4vw, 3.25rem)" }}>
               {doc.title}
@@ -60,17 +72,21 @@ export default async function DocPage({
 
             <div className="flex items-center gap-4">
               <div className="flex items-center gap-1.5 text-[11px] tracking-[0.1em] uppercase text-foreground/30">
-                <Clock className="w-3 h-3 text-indigo-400/50" suppressHydrationWarning />
+                <Clock className={`w-3 h-3 ${doc.section === 'swarm' ? 'text-amber-400/50' : 'text-indigo-400/50'}`} suppressHydrationWarning />
                 {doc.readingTime}
               </div>
               <span className="w-px h-3 bg-foreground/10" />
               <div className="flex items-center gap-1.5 text-[11px] tracking-[0.1em] uppercase text-foreground/30">
-                <BookOpen className="w-3 h-3 text-indigo-400/50" suppressHydrationWarning />
+                <BookOpen className={`w-3 h-3 ${doc.section === 'swarm' ? 'text-amber-400/50' : 'text-indigo-400/50'}`} suppressHydrationWarning />
                 {doc.wordCount.toLocaleString()} words
               </div>
             </div>
 
-            <div className="doc-rule mt-8" />
+            <div className={`mt-8 h-px`} style={{
+              background: doc.section === 'swarm'
+                ? 'linear-gradient(90deg, rgba(251,191,36,0.5) 0%, rgba(251,191,36,0.08) 50%, transparent 100%)'
+                : 'linear-gradient(90deg, rgba(99,102,241,0.5) 0%, rgba(99,102,241,0.08) 50%, transparent 100%)'
+            }} />
           </div>
 
           <MDXContent source={doc.content} />

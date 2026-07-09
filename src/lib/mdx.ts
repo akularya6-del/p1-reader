@@ -11,6 +11,7 @@ export type DocMeta = {
   excerpt?: string;
   readingTime: string;
   wordCount: number;
+  section: 'synthesis' | 'swarm';
 };
 
 export type Doc = DocMeta & {
@@ -53,6 +54,7 @@ export function getAllDocs(): DocMeta[] {
         excerpt: data.excerpt || content.slice(0, 150) + '...',
         readingTime: stats.readingTime,
         wordCount: stats.wordCount,
+        section: (parseInt(slug.slice(0, 2), 10) >= 7 ? 'swarm' : 'synthesis') as 'synthesis' | 'swarm',
       };
     });
 
@@ -74,6 +76,7 @@ export function getDocBySlug(slug: string): Doc | null {
       excerpt: data.excerpt || content.slice(0, 150) + '...',
       readingTime: stats.readingTime,
       wordCount: stats.wordCount,
+      section: (parseInt(slug.slice(0, 2), 10) >= 7 ? 'swarm' : 'synthesis') as 'synthesis' | 'swarm',
       content,
     };
   } catch (e) {
